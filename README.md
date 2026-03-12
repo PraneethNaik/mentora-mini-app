@@ -1,17 +1,67 @@
-# mentora
+# Mentora Mini App
 
-A new Flutter project.
+A simplified mobile application demonstrating role-based dashboards for Parents, Students, and Mentors.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+### Authentication Flow
 
-A few resources to get you started if this is your first Flutter project:
+* Login with mock API returning `userId`, `name`, and `role`
+* Role-based navigation to dashboards
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+### Parent Dashboard
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+* View students list
+* Create new student
+* Student list updates automatically after creation
+
+### Lessons Flow
+
+* View lessons
+* View sessions inside lessons
+* View session details
+
+### Mentor Dashboard
+
+* View assigned students
+* Access lessons and sessions through students
+
+---
+
+## Demo Login Credentials
+
+Use the following emails to test different roles:
+
+Parent Login
+Email: `parent@test.com`
+Password: any value
+
+Student Login
+Email: `student@test.com`
+Password: any value
+
+Mentor Login
+Email: `mentor@test.com`
+Password: any value
+
+---
+
+## Tech Stack
+
+* Flutter
+* Mock data (local)
+
+---
+
+## How to Run
+
+1. Clone the repository
+2. Run `flutter pub get`
+3. Run `flutter run`
+
+---
+
+## Notes
+
+* Authentication is simulated using mock data.
+* The app focuses on clean architecture, role-based navigation, and reusable components.
